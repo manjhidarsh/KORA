@@ -1,0 +1,28 @@
+# ---- Web framework ----
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20        # multipart form parsing for /upload
+
+# ---- RAG / embeddings / vector store (all free, embeddings run locally) ----
+llama-index-core==0.12.10       # RAG framework primitives
+sentence-transformers==3.3.1    # all-MiniLM-L6-v2 local embeddings
+chromadb==0.5.23                # local persistent vector store
+transformers==4.45.2           # tokenizer used by the fixed-size chunker
+
+# ---- Document parsing ----
+pypdf==5.1.0                    # PDF text extraction
+
+# ---- Advanced retrieval (hybrid + reranking + fuzzy query) ----
+rank-bm25==0.2.2                # BM25 keyword search for hybrid retrieval
+pyspellchecker==0.8.1           # local typo correction for query cleaning
+# Cross-encoder reranker (cross-encoder/ms-marco-MiniLM-L-6-v2) ships with
+# sentence-transformers above — no extra package needed.
+
+# ---- LLM providers (all free tier; pick one via LLM_PROVIDER in .env) ----
+groq==0.13.0                    # Groq Cloud (recommended free backend)
+google-generativeai==0.8.3      # Google Gemini (optional)
+# Hugging Face uses huggingface_hub, already installed via sentence-transformers.
+
+# ---- Utils ----
+python-dotenv==1.0.1
+numpy==1.26.4

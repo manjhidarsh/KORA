@@ -1,0 +1,2 @@
+# Keeps the embeddings/ folder in version control.
+# ChromaDB writes its persistent store here at runtime; those files are gitignored.

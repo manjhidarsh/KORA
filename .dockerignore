@@ -1,0 +1,17 @@
+# Build artifacts & deps (rebuilt inside the image)
+**/node_modules
+frontend/dist
+backend/.venv
+**/__pycache__
+**/*.pyc
+
+# Runtime data (regenerated / ephemeral)
+backend/embeddings
+backend/*.db
+backend/.cache
+
+# Secrets & local
+**/.env
+.git
+.gitignore
+DEPLOY.md
