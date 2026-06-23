@@ -1,14 +1,9 @@
 ---
-title: KORA
-emoji: 🛰️
-colorFrom: red
-colorTo: indigo
 sdk: docker
 app_port: 7860
-pinned: false
 ---
 
-# 🛰️ KORA — Knowledge-Oriented Retrieval Assistant
+# KORA — Knowledge-Oriented Retrieval Assistant
 
 > **Ask. Retrieve. Know.** A RAG assistant that answers questions over your own documents with streamed, source-cited answers.
 
@@ -21,7 +16,8 @@ pinned: false
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <!-- Add your live link once deployed: -->
-**Live demo:** https://huggingface.co/spaces/darshm/kora
+**Live demo:** [![Hugging Face Space](https://img.shields.io/badge/🤗%20Live%20Demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/darshm/kora)
+
 
 ---
 
