@@ -16,8 +16,7 @@ app_port: 7860
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <!-- Add your live link once deployed: -->
-**Live demo:** [![Hugging Face Space](https://img.shields.io/badge/🤗%20Live%20Demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/darshm/kora)
-
+**Live demo:** [kora.hf.space](https://huggingface.co/spaces/darshm/kora)
 
 ---
 
