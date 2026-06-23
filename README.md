@@ -21,7 +21,7 @@ pinned: false
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <!-- Add your live link once deployed: -->
-**Live demo:** _coming soon_
+**Live demo:** https://huggingface.co/spaces/darshm/kora
 
 ---
 
